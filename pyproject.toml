@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contratacoes-sinais"
+version = "0.1.0"
+description = "Explainable anomaly signals in Brazilian public procurement open data — human review always"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+contratacoes-sinais = "contratacoes_sinais.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,31 @@
+{
+  "versao": "0.1.0",
+  "limites_dispensa_2026": {
+    "art75_I_obras_engenharia": 130984.20,
+    "art75_II_outros": 65492.11,
+    "fonte": "Lei nº 14.133/2021, art. 75, I e II, valores atualizados pelo Decreto nº 12.807/2025 para 2026"
+  },
+  "regras": [
+    {"id":"dispensa-perto-do-limite","titulo":"Dispensa com valor muito próximo do limite legal","severidade":"media",
+     "fundamento":"Art. 75, I e II, da Lei 14.133/2021 (valores de 2026 pelo Decreto 12.807/2025). Valor entre 90% e 100% do limite merece conferência do enquadramento e do somatório do exercício (art. 75, §1º).",
+     "explicacoes_legitimas":["preço de mercado genuinamente próximo do teto","limite duplicado aplicável (consórcio/agência executiva, art. 75, §2º)","objeto enquadrado no inciso I, de limite maior"]},
+    {"id":"fracionamento-aparente","titulo":"Várias dispensas do mesmo órgão e objeto semelhante em janela curta","severidade":"alta",
+     "fundamento":"Art. 75, §1º, da Lei 14.133/2021: o limite considera o somatório do exercício e de objetos de mesma natureza. Três ou mais dispensas semelhantes em 30 dias somando acima do limite são padrão clássico de fracionamento a verificar.",
+     "explicacoes_legitimas":["demandas distintas e imprevisíveis no período","unidades gestoras diferentes sob o mesmo órgão","objetos semelhantes no título, diferentes na especificação"]},
+    {"id":"prazo-proposta-curto","titulo":"Prazo de proposta abaixo do mínimo usual","severidade":"media",
+     "fundamento":"Art. 55 da Lei 14.133/2021 fixa prazos mínimos de apresentação de propostas por modalidade e critério. Pregão com menos de 8 dias úteis entre publicação e encerramento merece conferência (aqui aproximado em dias corridos).",
+     "explicacoes_legitimas":["republicação ou retificação com prazo já cumprido","data de publicação no PNCP posterior à divulgação original","erro de registro de datas na fonte"]},
+    {"id":"homologado-acima-do-estimado","titulo":"Valor homologado bem acima do estimado","severidade":"media",
+     "fundamento":"Homologação mais de 10% acima do valor estimado indica estimativa frágil ou disputa fraca; merece leitura da ata e da pesquisa de preços.",
+     "explicacoes_legitimas":["estimativa defasada frente ao mercado","itens acrescidos ou quantidades maiores","orçamento sigiloso com estimativa interna distinta"]},
+    {"id":"inexigibilidade-valor-alto","titulo":"Inexigibilidade de valor elevado","severidade":"media",
+     "fundamento":"Art. 74 da Lei 14.133/2021: contratação direta por inviabilidade de competição. Valores acima de R$ 1 milhão merecem leitura da justificativa de exclusividade ou notória especialização.",
+     "explicacoes_legitimas":["fornecedor exclusivo comprovado","serviço técnico especializado legítimo","credenciamento ou chamamento público prévio"]},
+    {"id":"concentracao-contratacao-direta","titulo":"Órgão com predominância de contratação direta no recorte","severidade":"baixa",
+     "fundamento":"Proporção de dispensas e inexigibilidades acima de 70% das contratações do órgão no recorte (mínimo de 20) é sinal de perfil a contextualizar, não de irregularidade.",
+     "explicacoes_legitimas":["órgão com compras tipicamente de baixo valor","recorte curto ou sazonal","atividade finalística que exige contratação direta"]},
+    {"id":"qualidade-do-registro","titulo":"Registro com valor ausente ou zerado","severidade":"baixa",
+     "fundamento":"Contratação publicada sem valor estimado/homologado impede controle social e pode indicar falha de registro no PNCP.",
+     "explicacoes_legitimas":["orçamento sigiloso","registro em andamento, valor a publicar","contratação sem ônus"]}
+  ]
+}
